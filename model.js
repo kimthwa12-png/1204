@@ -47,8 +47,8 @@ function initialRate(alert) {
   const row=alert.inspections.find(item=>item.type==='최초 검사');
   return row ? row.defects/row.quantity*100 : null;
 }
-const model={lots,risks,states,checks,createAlert,orderedAlerts,accept,inspect,record,close,initialRate};
-if (typeof module==='object') module.exports=model;
-else globalThis.Dmask=model;
+const dmaskModel={lots,risks,states,checks,createAlert,orderedAlerts,accept,inspect,record,close,initialRate};
+if (typeof module==='object') module.exports=dmaskModel;
+else globalThis.Dmask=dmaskModel;
 
 
